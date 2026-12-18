@@ -1,0 +1,8 @@
+node_modules/
+.server/
+.npm-cache/
+*.log
+.env
+.env.*
+*.jar
+.DS_Store
